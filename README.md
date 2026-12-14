@@ -222,3 +222,5 @@ repository.
 ## License
 
 Choose and add a license before distributing this project publicly.
+## Dataset Download
+download cricket player dataset = https://rajesharepalli-could-fcpb4ccithwxh3gmxnauek.streamlit.app/
